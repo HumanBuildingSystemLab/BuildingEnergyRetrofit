@@ -1,0 +1,16 @@
+name: retrofit-ai
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch
+  - torchvision
+  - torchaudio
+  - cudatoolkit=11.8
+  - pip:
+      - transformers>=4.38
+      - peft>=0.9
+      - accelerate
